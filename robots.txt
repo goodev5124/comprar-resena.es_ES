@@ -2,5 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /gracias.html
 
-# Sitemap
 Sitemap: https://comprar-resena.com/sitemap.xml
